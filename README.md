@@ -1,1 +1,1 @@
-# OST-practical
+This is my first GitHub repository for OST practical.
